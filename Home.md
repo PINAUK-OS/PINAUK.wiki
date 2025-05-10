@@ -1,5 +1,6 @@
-## Welcome to the PINAUK wiki!
+#### Welcome to the PINAUK wiki!
 
-All documentation for the OS should be written here.
+###### The ultimate source of the kernel's documentation
 
-If you feel like helping, go ahead, do it!
+
+To browse through the API functions' documentations, use the sidebar
