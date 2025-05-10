@@ -1,3 +1,4 @@
 ## Documentation
-#### [UINT32* getFramebuffer();](https://github.com/Proximal-OS/PINAUK/wiki/UINT32*-getFramebuffer();)
-#### [UINT32 getFBPitch();](https://github.com/Proximal-OS/PINAUK/wiki/UINT32-getFBPitch();)
+#### [Main Page](https://github.com/PINAUK-OS/wiki)
+#### [UINT32* getFramebuffer();](https://github.com/PINAUK-OS/PINAUK/wiki/UINT32*-getFramebuffer();)
+#### [UINT32 getFBPitch();](https://github.com/PINAUK-OS/PINAUK/wiki/UINT32-getFBPitch();)
