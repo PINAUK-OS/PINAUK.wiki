@@ -1,1 +1,0 @@
-Use the sidebar to select API functions' docs
